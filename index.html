@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>NEXMEAL – Smarter Plates. Greener Planet.</title>
+<meta name="description" content="NEXMEAL is a smart campus canteen and food-waste management system with demand prediction, food rescue and impact tracking.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<nav id="nav"></nav><main id="app"></main><div id="toast"></div>
+<button id="fab" onclick="tc()" aria-label="Open PLATE AI chat">💬</button>
+<div id="chat" hidden><div style="padding:10px 14px;background:var(--ink);color:var(--bg)"><b>PLATE AI</b><div style="font-size:.72rem">Rule-based assistant · reads this site’s data · no external AI API connected</div></div><div id="msgs"></div><div style="padding:8px;display:flex;gap:6px"><input id="cq" placeholder="Ask about menu, crowd, waste…" style="margin:0" onkeydown="if(event.key==='Enter')ask()"><button class="b sm" onclick="ask()">Send</button></div></div>
+<script src="app.js"></script></body></html>
